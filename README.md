@@ -2,7 +2,7 @@
 
 Finance jobs in Charlotte, North Carolina: investment and corporate banking, real estate finance, wealth management, private equity and trading.
 
-**54 jobs free to read.** Updated January 1, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/charlotte?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-search).
+**53 jobs free to read.** Updated January 1, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/charlotte?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-account).** Free account with Google, no card. You need it to apply.
 
@@ -18,7 +18,7 @@ Finance jobs in Charlotte, North Carolina: investment and corporate banking, rea
 
 - **Jan 31** · [Commercial Credit Analyst- CRE](https://www.bellavego.com/jobs/fifth-third-commercial-credit-analyst-cre-b0f4f19?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-closing) · Fifth Third · Charlotte, NC · 2+ yrs
 
-Jump to: [First jobs, 0-2 years (9)](#first-jobs-0-2-years-9) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (27)](#2-5-years-27) · [6+ years and senior titles (7)](#6-years-and-senior-titles-7)
+Jump to: [First jobs, 0-2 years (9)](#first-jobs-0-2-years-9) · [Internships and summer programs (10)](#internships-and-summer-programs-10) · [2-5 years (27)](#2-5-years-27) · [6+ years and senior titles (7)](#6-years-and-senior-titles-7)
 
 **Closest lists:** [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027) · [Investment Banking Jobs](https://github.com/bellavego/investment-banking-jobs) · [Wealth Management Jobs](https://github.com/bellavego/wealth-management-jobs) · [Real Estate Finance Jobs](https://github.com/bellavego/real-estate-finance-jobs) · [Lateral Finance Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-finance-jobs)
 
@@ -38,12 +38,11 @@ First jobs and internships come first, then 2-5 years, then senior roles.
 | [Bank of America](https://www.bellavego.com/firms/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.firm) | [Real Estate Syndications Analyst](https://www.bellavego.com/jobs/bank-of-america-real-estate-syndications-analyst-2625ec7?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.role) | Charlotte, NC | 0-2 yrs (est.) |  | Dec 7 | [Apply](https://www.bellavego.com/jobs/bank-of-america-real-estate-syndications-analyst-2625ec7?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.apply) |
 | [Truist Securities](https://www.bellavego.com/firms/truist-securities?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.firm) | [Wealth Brokerage Trader](https://www.bellavego.com/jobs/truist-securities-wealth-brokerage-trader-atlanta-ga-charlotte-nc-or-richmond-va-3c3fa03?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.role) | Charlotte, NC +1 | 1+ yr | $47K-$96K | Dec 3 | [Apply](https://www.bellavego.com/jobs/truist-securities-wealth-brokerage-trader-atlanta-ga-charlotte-nc-or-richmond-va-3c3fa03?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.apply) |
 
-## Internships and summer programs (11)
+## Internships and summer programs (10)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
 | [KeyBanc Capital Markets](https://www.bellavego.com/firms/keybanc-capital-markets?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.firm) | [2027 KBCM Investment Banking Summer Analyst - Charlotte, NC](https://www.bellavego.com/jobs/keybanc-capital-markets-2027-kbcm-investment-banking-summer-analyst-charlotte-nc-f0dd501?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.role) | Charlotte, NC | Summer 2027 |  | Dec 22 | [Apply](https://www.bellavego.com/jobs/keybanc-capital-markets-2027-kbcm-investment-banking-summer-analyst-charlotte-nc-f0dd501?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.apply) |
-| Grubb Properties | [Capital Markets Intern](https://www.bellavego.com/jobs/grubb-properties-capital-markets-intern-cd6e9ca?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.role) | Charlotte, NC | Summer 2027 |  | Dec 21 | [Apply](https://www.bellavego.com/jobs/grubb-properties-capital-markets-intern-cd6e9ca?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.apply) |
 | [Barings](https://www.bellavego.com/firms/barings?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.firm) | [Private Equity Solutions Summer Internship](https://www.bellavego.com/jobs/barings-private-equity-solutions-summer-internship-f116d0c?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.role) | Charlotte, NC | Internship |  | Dec 21 | [Apply](https://www.bellavego.com/jobs/barings-private-equity-solutions-summer-internship-f116d0c?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.apply) |
 | [MUFG](https://www.bellavego.com/firms/mufg/2028-summer?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.firm) | [2028 Investment Banking Summer Analyst - Charlotte](https://www.bellavego.com/jobs/mufg-2028-investment-banking-summer-analyst-charlotte-09c26a8?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.role) | Charlotte, NC | Summer 2028 | $69K | Dec 15 | [Apply](https://www.bellavego.com/jobs/mufg-2028-investment-banking-summer-analyst-charlotte-09c26a8?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.apply) |
 | [Piper Sandler](https://www.bellavego.com/firms/piper-sandler/2028-summer?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.firm) | [Campus Recruiting - 2028 Investment Banking Summer Analyst - Charlotte, NC](https://www.bellavego.com/jobs/piper-sandler-campus-recruiting-2028-investment-banking-summer-analyst-charlotte-nc-8365317?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.role) | Charlotte, NC | Summer 2028 | $110K | Dec 1 | [Apply](https://www.bellavego.com/jobs/piper-sandler-campus-recruiting-2028-investment-banking-summer-analyst-charlotte-nc-8365317?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.apply) |
@@ -100,7 +99,7 @@ First jobs and internships come first, then 2-5 years, then senior roles.
 
 ## This list in numbers
 
-**54 open postings from 34 employers on our board**.
+**53 open postings from 33 employers on our board**.
 
 **Employers with the most open roles:** Truist Securities (7), Bank of America (4), Wells Fargo (4), Fifth Third (3), Barings (2), Huntington Bancshares (2). 19 postings state pay.
 
