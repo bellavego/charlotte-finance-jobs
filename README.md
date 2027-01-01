@@ -2,11 +2,11 @@
 
 Finance jobs in Charlotte, North Carolina: investment and corporate banking, real estate finance, wealth management, private equity and trading.
 
-**54 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/charlotte?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-search).
+**54 jobs free to read.** Updated January 1, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/charlotte?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-account).** Free account with Google, no card. You need it to apply.
 
-**Recent free jobs**
+**Posted since Dec 22: 15 jobs**
 
 - [Private Wealth Service & Support Specialist](https://www.bellavego.com/jobs/citizens-financial-group-private-wealth-service-support-specialist-charlotte-nc-fdd3800?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-free) · Citizens Financial Group · Charlotte, NC · 0-2 yrs (est.) · posted Dec 28
 - [Analyst - Sponsor and Leveraged Finance - Portfolio Management](https://www.bellavego.com/jobs/huntington-bancshares-analyst-sponsor-and-leveraged-finance-portfolio-management-5e70373?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-free) · Huntington Bancshares · Charlotte, NC +1 · 1+ yr · $52K-$101K a year · posted Dec 23
