@@ -9,10 +9,12 @@ Finance jobs in Charlotte, North Carolina: investment and corporate banking, rea
 **Posted since Dec 22: 15 jobs**
 
 - [Analyst - Sponsor and Leveraged Finance - Portfolio Management](https://www.bellavego.com/jobs/huntington-bancshares-analyst-sponsor-and-leveraged-finance-portfolio-management-5e70373?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-free) · Huntington Bancshares · Charlotte, NC +1 · 1+ yr · $52K-$101K a year · posted Dec 23
-- [Analyst, Investment Banking - Investment Grade Syndicated Loans & Acquisition…](https://www.bellavego.com/jobs/wells-fargo-analyst-investment-banking-investment-grade-syndicated-loans-acquisiti-73d2093?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-free) · Wells Fargo · Charlotte, NC · 0-2 yrs (est.) · $110K-$135K a year · posted Dec 23
+- [Merrill Advisor Development Program - Financial Advisor](https://www.bellavego.com/jobs/bank-of-america-merrill-advisor-development-program-financial-advisor-charlotte-associ-4320349?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-free) · Bank of America · Charlotte, NC · 1+ yr · posted Dec 22
 - [2027 KBCM Investment Banking Summer Analyst - Charlotte, NC](https://www.bellavego.com/jobs/keybanc-capital-markets-2027-kbcm-investment-banking-summer-analyst-charlotte-nc-f0dd501?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-free) · KeyBanc Capital Markets · Charlotte, NC · Summer 2027 · posted Dec 22
-- [Private Wealth Service & Support Specialist](https://www.bellavego.com/jobs/citizens-financial-group-private-wealth-service-support-specialist-charlotte-nc-fdd3800?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-free) · Citizens Financial Group · Charlotte, NC · 5+ yrs · posted Dec 28
-- [Private Wealth Client Associate](https://www.bellavego.com/jobs/bank-of-america-private-wealth-client-associate-4fc333f?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-free) · Bank of America · Charlotte, NC · 2+ yrs (est.) · posted Dec 23
+- [Associate, Corporate Banking - Industrials Portfolio Management](https://www.bellavego.com/jobs/wells-fargo-associate-corporate-banking-industrials-portfolio-management-017264b?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-free) · Wells Fargo · Charlotte, NC +1 · 2+ yrs · $125K-$175K a year · posted Dec 23
+- [Registered Client Service Associate](https://www.bellavego.com/jobs/morgan-stanley-registered-client-service-associate-6ed2c0c?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.top-free) · Morgan Stanley · Charlotte, NC · 2+ yrs · posted Dec 22
+
+**In college?** Class of 2029: [summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships). Class of 2028: [summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law). Class of 2027: [first jobs](https://github.com/bellavego/finance-new-grad-2027).
 
 **Closing in the next 60 days (1 job)**
 
@@ -115,6 +117,7 @@ First jobs and internships come first, then 2-5 years, then senior roles.
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.sheet)).
+- [Finance interview questions](https://github.com/bellavego/finance-interview-questions): practice questions with worked answers, by topic.
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=charlotte-finance-jobs&utm_content=charlotte-finance-jobs.answers).
 
